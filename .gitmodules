@@ -1,0 +1,4 @@
+[submodule "mechanisms/anxiety"]
+	path = mechanisms/anxiety
+	url = https://github.com/M4rco04/Anxiety_Mechanism_at_Autonomous_Robot.git
+	branch = main
