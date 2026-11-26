@@ -8,7 +8,7 @@ Each mechanism is developed in its own repository and linked here as a **Git sub
 
 | Mechanism | Description | Repository |
 |-----------|-------------|------------|
-| Anxiety | Conditioned-anxiety control mechanism. A rover that experiences a dangerous event learns in a single act to avoid the circumstances of that event. Hex-grid simulation on real terrain maps (Jezero crater on Mars, Atacama Desert on Earth), compared with a plain rover, a fuzzy-rule rover and a radio-linked swarm. Based on Bielecki et al. (2015 and 2017). | [Anxiety_Mechanism_at_Autonomous_Robot](https://github.com/M4rco04/Anxiety_Mechanism_at_Autonomous_Robot) |
+| Anxiety | Conditioned-anxiety control mechanism. A rover that experiences a dangerous event learns in a single act to avoid the circumstances of that event. Hex-grid simulation on real terrain maps (Jezero crater on Mars, Atacama Desert on Earth), compared with a plain rover, a fuzzy-rule rover and a radio-linked swarm. Based on Bielecki et al. (2017 and 2025). | [Anxiety_Mechanism_at_Autonomous_Robot](https://github.com/M4rco04/Anxiety_Mechanism_at_Autonomous_Robot) |
 
 ## Repository structure
 
