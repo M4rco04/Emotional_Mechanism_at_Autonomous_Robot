@@ -1,12 +1,8 @@
-[submodule "mechanisms/anxiety"]
-	path = mechanisms/anxiety
+[submodule "mechanisms/Anxiety_Mechanism_at_Autonomous_Robot"]
+	path = mechanisms/Anxiety_Mechanism_at_Autonomous_Robot
 	url = https://github.com/M4rco04/Anxiety_Mechanism_at_Autonomous_Robot.git
 	branch = main
 [submodule "mechanisms/Fuzzy_Conditioned_Fear_Module_at_Autonomous_Robot"]
 	path = mechanisms/Fuzzy_Conditioned_Fear_Module_at_Autonomous_Robot
-	url = git@github.com:M4rco04/Fuzzy_Conditioned_Fear_Module_at_Autonomous_Robot.git
-	branch = main
-[submodule "mechanisms/Anxiety_Mechanism_at_Autonomous_Robot"]
-	path = mechanisms/Anxiety_Mechanism_at_Autonomous_Robot
-	url = git@github.com:M4rco04/Anxiety_Mechanism_at_Autonomous_Robot.git
+	url = https://github.com/M4rco04/Fuzzy_Conditioned_Fear_Module_at_Autonomous_Robot.git
 	branch = main
